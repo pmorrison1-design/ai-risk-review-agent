@@ -1,0 +1,15 @@
+PROPOSAL: AI coding assistant for the engineering team
+
+Requested by: Engineering
+Date: December 2026
+
+We would like to give our 200 developers an AI coding assistant. The tool can
+read our full source code, suggest changes, and commit code to the main branch.
+To move quickly, we plan to let it commit without a human reviewing each change.
+
+The tool comes from an outside vendor, and our code would be sent to the
+vendor's servers for processing. The engineering team selected the tool after
+a two week trial. Security and legal have not yet reviewed the contract.
+
+We have not decided what happens if the tool introduces a vulnerability.
+We would like to start next month.
