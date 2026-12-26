@@ -1,0 +1,14 @@
+# Never commit keys or local settings
+.env
+*.key
+
+# Output of local runs
+agent_log.jsonl
+findings.txt
+reports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+agentenv/
