@@ -116,3 +116,7 @@ I built this with the help of an AI coding assistant, which wrote much of the co
 
 Dr. Paul Morrison, DSc, MPhil, MBA
 [LinkedIn](https://www.linkedin.com/in/paul-m-2332933/)
+
+## Related work
+
+My [LLM Release Gate Agent](https://github.com/pmorrison1-design/llm_release_gate) covers the step after this one. Once an AI application is built, the gate assigns a risk tier, checks the evidence package, runs injection and data isolation tests, and returns a pass, limited pilot, or block decision. This agent assesses the plan. The gate tests the finished application before release.
